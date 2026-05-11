@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+scipy
+geopandas
+shapely
+rasterio
+fiona
+pykrige
+scikit-learn
+openpyxl
+xlrd
+

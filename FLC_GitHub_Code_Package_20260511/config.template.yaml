@@ -1,0 +1,18 @@
+# Copy this file to config.yaml and update paths for your own machine.
+
+project_root: "."
+
+data:
+  synthetic_dir: "examples/synthetic"
+  real_case_dir: "data/real_case_not_included"
+
+outputs:
+  results_dir: "results"
+  figures_dir: "results/figures"
+  tables_dir: "results/tables"
+
+parameters:
+  lambda_default: 1.0
+  beta_default: 0.37
+  perturbation_scales: [0.80, 0.90, 1.00, 1.10, 1.20]
+

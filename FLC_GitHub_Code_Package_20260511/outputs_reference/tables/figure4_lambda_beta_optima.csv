@@ -1,0 +1,3 @@
+﻿metric,best_lambda,best_beta,best_value_m
+RMSE,1.0,0.37,32.96777257038877
+MAE,0.95,0.21,20.781727565153865

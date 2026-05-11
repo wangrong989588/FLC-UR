@@ -1,0 +1,11 @@
+﻿Method,$\lambda$,"Distance
+decay",$\beta$,"RMSE
+(m)","MAE
+(m)","ME
+(m)",$R^2$,"Median boundary
+|correction| (m)","P90 boundary
+|correction| (m)"
+$Z_1$ baseline,-,-,-,41.33,23.75,-18.82,0.767,-,-
+FLC full,1.00,Yes,0.37,36.60,18.69,-11.48,0.817,0.85,2.22
+FLC no-decay,1.00,No,0.24,34.07,18.19,-8.98,0.842,11.04,28.80
+FLC symmetric,0.50,Yes,0.09,40.65,22.96,-18.64,0.774,-,-

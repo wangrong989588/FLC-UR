@@ -1,0 +1,4 @@
+﻿diagnostic,model,n,RMSE,MAE,ME,P90_abs_error,n_fault_samples,near_boundary_u,full_median_near_boundary_correction_m,nodecay_median_near_boundary_correction_m,full_p90_near_boundary_correction_m,nodecay_p90_near_boundary_correction_m,median_nodecay_extra_near_boundary_m,p90_nodecay_extra_near_boundary_m,median_nodecay_to_full_near_boundary_ratio
+validation_points,FLC full,40.0,36.60296225924421,18.694737686575046,-11.475884319791405,33.33664683415005,,,,,,,,,
+validation_points,FLC no-decay,40.0,34.0702687303433,18.19225244140625,-8.983752075195444,32.471976318359395,,,,,,,,,
+near_boundary_regularization,Full vs no-decay,,,,,,2030.0,0.95,0.8510000000000008,11.04,2.220000000000002,28.799999999999997,10.188999999999998,26.579999999999995,12.972972972972961

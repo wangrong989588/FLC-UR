@@ -1,0 +1,4 @@
+No license has been selected yet.
+
+Before making this repository public, choose a license with all co-authors and confirm that the code and included example data can be released under that license.
+

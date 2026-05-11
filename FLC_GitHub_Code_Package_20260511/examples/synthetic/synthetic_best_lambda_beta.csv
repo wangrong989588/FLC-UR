@@ -1,0 +1,3 @@
+case,lambda_best_flc,beta_best_flc,lambda_ur_fixed,H_ur_est,cal_rmse_best_flc
+S1,0.7,1.0,0.5,32.681564012535105,6.462127436502761
+S2,0.7,0.67,0.5,19.828606621150996,7.460373135257124
